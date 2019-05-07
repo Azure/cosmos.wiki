@@ -28,3 +28,4 @@ SDK team tracks their work using a project board - https://github.com/orgs/Azure
 - [Mo](https://github.com/orgs/Azure/projects/31?card_filter_query=assignee%3Amoderakh)
 - [Naveen](https://github.com/orgs/Azure/projects/31?card_filter_query=assignee%3Asimplynaveen20)
 - [Srinath](https://github.com/orgs/Azure/projects/31?card_filter_query=assignee%3Asrinathnarayanan)
+- [Steve](https://github.com/orgs/Azure/projects/31?card_filter_query=assignee%3Asouthpolesteve)
