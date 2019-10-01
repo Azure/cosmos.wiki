@@ -16,7 +16,6 @@ SDK team tracks their work using a project board - https://github.com/orgs/Azure
 
 ### People based
 - [Bhaskar](https://github.com/orgs/Azure/projects/31?card_filter_query=assignee%3Ambhaskar)
-- [Chris](https://github.com/orgs/Azure/projects/31?card_filter_query=assignee%3Achristopheranderson)
 - [David](https://github.com/orgs/Azure/projects/31?card_filter_query=assignee%3ADavid-Noble-at-work)
 - [Deborah](https://github.com/orgs/Azure/projects/31?card_filter_query=assignee%3Adeborahc)
 - [Garrett](https://github.com/orgs/Azure/projects/31?card_filter_query=assignee%3Aausfeldt)
@@ -27,5 +26,4 @@ SDK team tracks their work using a project board - https://github.com/orgs/Azure
 - [Milis](https://github.com/orgs/Azure/projects/31?card_filter_query=assignee%3Amilismsft)
 - [Mo](https://github.com/orgs/Azure/projects/31?card_filter_query=assignee%3Amoderakh)
 - [Naveen](https://github.com/orgs/Azure/projects/31?card_filter_query=assignee%3Asimplynaveen20)
-- [Srinath](https://github.com/orgs/Azure/projects/31?card_filter_query=assignee%3Asrinathnarayanan)
 - [Steve](https://github.com/orgs/Azure/projects/31?card_filter_query=assignee%3Asouthpolesteve)
