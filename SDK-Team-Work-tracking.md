@@ -6,15 +6,16 @@ SDK team tracks their work using a project board - https://github.com/orgs/Azure
 
 ### Crew based
 - [.NET Crew query](https://github.com/orgs/Azure/projects/31?card_filter_query=repo%3Aazure%2Fazure-cosmos-dotnet-v3)
-- [Java/Python/JS Crew query](https://github.com/orgs/Azure/projects/31?card_filter_query=-repo%3Aazure%2Fazure-cosmos-dotnet-v3)
+- [Java Crew query](https://github.com/orgs/Azure/projects/31?card_filter_query=repo%3Aazure%2Fazure-sdk-for-java)
 
 ### Repo based
 - [.NET](https://github.com/orgs/Azure/projects/31?card_filter_query=repo%3Aazure%2Fazure-cosmos-dotnet-v3)
-- [Java](https://github.com/orgs/Azure/projects/31?card_filter_query=repo%3Aazure%2Fazure-cosmosdb-java)
+- [Java](https://github.com/orgs/Azure/projects/31?card_filter_query=repo%3Aazure%2Fazure-sdk-for-java)
 - [JS](https://github.com/orgs/Azure/projects/31?card_filter_query=repo%3Aazure%2Fazure-cosmos-js)
 - [Python](https://github.com/orgs/Azure/projects/31?card_filter_query=repo%3Aazure%2Fazure-cosmos-python)
 
 ### People based
+- [Annie](https://github.com/orgs/Azure/projects/31?card_filter_query=assignee%3Axinlian12)
 - [Bhaskar](https://github.com/orgs/Azure/projects/31?card_filter_query=assignee%3Ambhaskar)
 - [David](https://github.com/orgs/Azure/projects/31?card_filter_query=assignee%3ADavid-Noble-at-work)
 - [Deborah](https://github.com/orgs/Azure/projects/31?card_filter_query=assignee%3Adeborahc)
